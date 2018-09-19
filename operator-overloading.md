@@ -5,6 +5,14 @@
 ```cpp
   extern template ostream& operator<<(ostream&, const char*);
 ```
+  * 各种container里面的[] 操作
+```cpp
+operator[](const key_type& __k)
+{
+   __profcxx_map_to_unordered_map_find(this, size());
+   return _Base::operator[](__k);
+}
+```
 
 3. member operator / non-member operator / friend operator 的取舍, [链接](http://www.eecs.umich.edu/courses/eecs2807/generalFAQ/Operator_Overloading.html)
   * operator可以是单目或者是双目运算，
