@@ -23,3 +23,8 @@ struct product {
 product apple;
 product banana, melon;
 ```
+****
+other data types
+```cpp
+typedef oldtype newtype;    # create an alias of old type
+```
