@@ -1,0 +1,1 @@
+1. 怎么cast 一个variable到另外一个variable
