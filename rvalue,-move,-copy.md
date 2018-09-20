@@ -22,8 +22,8 @@ In [rvalue Reference Introduction](http://www.open-std.org/jtc1/sc22/wg21/docs/p
 > The move constructor is typically called when an object is initialized (by direct-initialization or copy-initialization) from rvalue (xvalue or prvalue) (until C++17)xvalue (since C++17) of the same type, including
 ```cpp
 T a = std::move(b); or T a(std::move(b)); //initialization
-f(std::move(a)); // function argument 
-return a; //function return
+f(std::move(a)); // function argument, 此时的函数declare是** pass by value**
+return a; //function return, 此时函数的声明是**return by value**
 ```
 3. 多个constructor 函数时候的触发优先级
 > If both copy and move constructors are provided and no other constructors are viable, overload resolution selects the move constructor if the argument is an rvalue of the same type (an xvalue such as the result of **std::move** or a prvalue such as a **nameless temporary** (until C++17)), and selects the copy constructor if the argument is an lvalue
