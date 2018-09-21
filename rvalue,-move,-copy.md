@@ -23,4 +23,4 @@ return a; //function return, 此时函数的声明是**return by value**
 rvalue: 值没有具体的memory，只是在寄存器上面又一个数，但是没有对应的memory的位置
 比如function(), 或者是std:move()
 
-4. 
+4. **move 函数传入的参数既可以是lvalue， 也可以是rvalue**, 具体解释见[stack overflow](https://stackoverflow.com/a/7518365)
