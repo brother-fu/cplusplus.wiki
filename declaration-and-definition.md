@@ -7,6 +7,13 @@
 4. since in c++, `int x` not only declares but also **defines** the variable, we can not use it in a header file unless we lead it with extern
 
 5. different symbol has different default link visibility
-Non-const global variables have external linkage by default
-Const global variables have internal linkage by default
-Functions have external linkage by default
+- Non-const global variables have external linkage by default
+- Const global variables have internal linkage by default
+- Functions have external linkage by default
+
+
+6. **Forward declaration**: only makes sense in header file, cause there is no actual usage of the declaration in other part of the header file, the way to do forward declaration
+```cpp
+class A;
+void f (A a){}
+```
