@@ -4,7 +4,7 @@
 
 2. user provided ctor: not implicitly declared, or **defaulted** 
 
-3. when no user provided ctro，会declare, 但是definition 会被主动的deleted or 被动deleted
+3. when no user provided ctro，会declare, 但是definition 会被主动的deleted (=deleted) or 被动deleted
 <br>
 
 > when reference does not have default initializer, or const member no default constructor.
