@@ -8,7 +8,8 @@
 <br>
 
 > when reference does not have default initializer, or const member no default constructor.
-(含有**reference** / **const** member)的时候.
+(含有**reference** / **const** member)的时候.  
+> 
 
 4. 如果没有deleted, 可能会是trivial default ctor (虽然定义了，**但是不做任何事情**)
 - ctor is not user defined
