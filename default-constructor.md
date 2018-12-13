@@ -6,7 +6,7 @@
 
 3. when no user provided ctro，会declare, 但是definition 会被主动的deleted or 被动deleted
 <br>
--- when reference does not have default initializer, or const member no default constructor.
+- when reference does not have default initializer, or const member no default constructor.
 (含有**reference** / **const** member)的时候.
 
 4. 如果没有deleted, 可能会是trivial default ctor (虽然定义了，**但是不做任何事情**)
