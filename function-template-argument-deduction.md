@@ -46,3 +46,32 @@ int f(T&&);
     int n1 = f(i); // argument is lvalue: calls f<int&>(int&) (special case)
     int n2 = f(0); // argument is not lvalue: calls f<int>(int&&)
 ```
+
+-----
+> 能推导的parameter类型
+
+- T;
+- cv-list T;
+- T*;
+- T&;
+- T&&;
+- T[integer-constant];
+- class-template-name<T>;
+- type(T);
+- T();
+- T(T);
+- T type::*;
+- type T::*;
+- T T::*;
+- T(type::*)();
+- type(T::*)();
+- type(type::*)(T);
+- type(T::*)(T);
+- T (type::*)(T);
+- T (T::*)();
+- T (T::*)(T);
+- type[i];
+- class-template-name<I>;
+- TT<T>;
+- TT<I>;
+- TT<>;
