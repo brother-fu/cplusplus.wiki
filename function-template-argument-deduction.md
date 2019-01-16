@@ -16,6 +16,10 @@ int(*ptr)(float) = convert;
 >
 >    [P是template函数declare参数类型，A是实际传入的参数类型](https://en.cppreference.com/w/cpp/language/template_argument_deduction#Other_contexts)
 
+> 推导T的过程，A的reference永远被移除，如果P不是reference/pointer的话，cv也被移除
+> 即便是template,也是lvalue reference只能接收lvalue, rvalue reference 接受rvalue, 所以需要overload, 注意universal reference 是个特殊情况，T&&
+
+
 ### P非reference： A是数组或者函数的话，P decay成指针； A的CV特点不能保留
 ```CPP
 template<class T> void f(T);
@@ -24,7 +28,7 @@ f(c); // P = T, A = const int, adjusted to int: deduced T = int
 ```
 ### P是cv-qualified，cv-qualified 被忽视
 
-### P reference: 完全copy被reference的位置参数的特点，包含CV特性
+### P reference or pointer: 完全copy被reference的位置参数的特点，包含CV特性
 ```CPP
 template<class... Types> void f(Types&...);  // reference 能够完整保留cv-qualification特性
  
@@ -38,7 +42,7 @@ void h(int x, float& y)
                 // calls f<int, float, const int>
 }
 ```
-### P是非CV-qualified rvalue reference （特殊情况， perfect forwarding 基础）：
+### P是非CV-qualified rvalue reference, aka universal reference （特殊情况， perfect forwarding 基础）：
 ```CPP
 template<class T>
 int f(T&&);   
