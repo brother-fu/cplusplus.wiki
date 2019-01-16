@@ -16,7 +16,7 @@ int(*ptr)(float) = convert;
 >
 >    [P是template函数declare参数类型，A是实际传入的参数类型](https://en.cppreference.com/w/cpp/language/template_argument_deduction#Other_contexts)
 
-> 推导T的过程，A的reference永远被移除，如果P不是reference/pointer的话，cv也被移除, P的cv特性可能不在T上面反应，但是会在最终的P上面反应，具体为P为const的话，最后的应该也是const
+> [非常重要]推导T的过程，A的reference永远被移除，如果P不是reference/pointer的话，cv也被移除, P的cv特性可能不在T上面反应，但是会在最终的P上面反应，具体为P为const的话，最后的应该也是const
 > 即便是template,也是lvalue reference只能接收lvalue, rvalue reference 接受rvalue, 所以需要overload, 注意universal reference 是个特殊情况，T&&
 
 
