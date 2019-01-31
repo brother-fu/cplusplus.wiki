@@ -20,3 +20,5 @@ Friend function example
 
 > more to come, if you have time
 https://stackoverflow.com/questions/5695548/public-friend-swap-member-function
+
+> 一个更好的例子，参见[LInk](https://blog.csdn.net/jackystudio/article/details/11799777)
