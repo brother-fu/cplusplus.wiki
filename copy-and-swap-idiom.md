@@ -8,6 +8,10 @@ basically, copy assignment的时候有很多要注意的东西，
 2. 申请新资源(new array)失败了怎么办 ？
 
 **所以需要copy-and-swap idiom**
+> 具体的实现原理是
+1. 先创建一个新的instance  --> copy constructor 要ready
+2. 然后swap这个instance的内容到target --> 需要一个coustom的swap function,
+3. **此时不能用**`std::swap`, 因为std::swap会call copy assignment.   --> 无限循环下去
 
 实现的例子，参见 [Link](https://stackoverflow.com/questions/3279543/what-is-the-copy-and-swap-idiom#3279550)
 
