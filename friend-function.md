@@ -18,4 +18,5 @@ Friend function example
     };
 
 
-> 
+> more to come, if you have time
+https://stackoverflow.com/questions/5695548/public-friend-swap-member-function
