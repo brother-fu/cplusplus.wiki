@@ -1,3 +1,6 @@
+## 让你能在一个free的method，method的传入参数是另一个class的情况下，访问那个class private field的信息
+
+
 Friend function example
 
     class dumb_array {
