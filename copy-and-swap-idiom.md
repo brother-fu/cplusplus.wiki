@@ -5,7 +5,13 @@
 
 basically, copy assignment的时候有很多要注意的东西，
 1. 什么时候删原来的资源 ？
-2. 申请新资源(new array)失败了怎么办 ？
+2. 申请新资源(new array)失败了怎么办 **Exception**？
+ 
+
+copy-and-swap idiom can get the copy during **function call for free**, you get the free copy by free
+
+Code Example
+https://gist.github.com/brother-fu/2dbe6447426eb348d2a684b529a9163a
 
 **所以需要copy-and-swap idiom**
 > 具体的实现原理是
